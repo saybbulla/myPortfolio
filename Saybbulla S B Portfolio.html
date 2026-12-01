@@ -1,0 +1,435 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Saybbulla S B Portfolio</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%237fabff'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' text-anchor='middle' fill='%230c1328'%3ESB%3C/text%3E%3C/svg%3E">
+<meta property="og:title" content="Saybbulla S B, Full-Stack Software Developer">
+<meta property="og:description" content="Python, Django, Angular, NestJS and MySQL.">
+<meta name="description" content="Saybbulla S B, full-stack software developer in Hyderabad. Python, Django, Angular, NestJS and MySQL.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,500..800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* Layout: left-aligned name beside a live permission-checked request; sections follow in one column */
+:root{
+  color-scheme:dark;
+  --bg:#0c1328; --panel:#131d3b; --line:#263561; --ink:#edf1fa; --soft:#a8b3d1;
+  --key:#7fabff; --ok:#52d6a8; --no:#ff7f8d;
+  --display:"Bricolage Grotesque",system-ui,sans-serif;
+  --body:"IBM Plex Sans",system-ui,sans-serif;
+  --mono:"IBM Plex Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{background:var(--bg);color:var(--ink);font:400 17px/1.65 var(--body);overflow-x:hidden}
+canvas#net{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.45}
+header,main,footer{position:relative;z-index:1}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--key);outline-offset:3px}
+h1,h2,h3{font-family:var(--display);line-height:1.05;text-wrap:balance}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);font-weight:700;margin-bottom:36px;letter-spacing:-.02em}
+h3{font-size:1.6rem}
+section{padding:80px 0}
+p{max-width:62ch}
+
+header{position:sticky;top:0;z-index:10;background:rgba(12,19,40,.86);backdrop-filter:blur(10px)}
+.bar{position:absolute;left:0;bottom:0;height:3px;width:100%;background:var(--key);transform-origin:left;transform:scaleX(0)}
+nav{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;flex-wrap:wrap}
+nav strong{font-family:var(--display);font-size:1.3rem}
+nav ul{display:flex;gap:22px;list-style:none;flex-wrap:wrap}
+nav a{text-decoration:none;color:var(--soft);padding-bottom:4px;background:linear-gradient(var(--key),var(--key)) left bottom/0 2px no-repeat;transition:background-size .3s,color .3s}
+nav a:hover,nav a.on{color:var(--ink);background-size:100% 2px}
+
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center;padding:80px 0 96px}
+.hero>*{min-width:0}
+.name{font:600 1.15rem var(--body);color:var(--key);margin-bottom:14px;animation:fade .7s both}
+h1{font-size:clamp(2.6rem,5.6vw,4.4rem);font-weight:700;letter-spacing:-.03em;margin-bottom:22px;animation:fade .8s .12s both}
+.lede{font-size:1.15rem;color:var(--soft);animation:fade .8s .26s both}
+@keyframes fade{from{opacity:0;transform:translateY(16px)}}
+.actions{display:flex;gap:14px;margin-top:32px;flex-wrap:wrap;animation:fade .8s .8s both}
+.btn{display:inline-block;font:600 1rem var(--body);padding:13px 24px;border-radius:8px;border:2px solid var(--key);background:var(--key);color:var(--bg);text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .2s}
+.btn:hover{box-shadow:0 8px 28px rgba(127,171,255,.28)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}
+
+.console{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:24px;animation:fade .9s .4s both;box-shadow:0 30px 80px rgba(3,6,30,.5)}
+.console h2{font-size:1.35rem;margin:0 0 6px}
+.console>p{color:var(--soft);font-size:.95rem;margin-bottom:18px}
+.roles{display:flex;gap:8px;margin-bottom:20px;flex-wrap:wrap}
+.roles button{flex:1;min-width:90px;font:500 .95rem var(--body);padding:9px;border-radius:8px;border:1px solid var(--line);background:transparent;color:var(--ink);cursor:pointer;transition:.2s}
+.roles button[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.flow{position:relative;list-style:none}
+.flow::before{content:"";position:absolute;left:12px;top:20px;bottom:20px;width:2px;background:var(--line)}
+.flow li{position:relative;display:flex;justify-content:space-between;gap:12px;align-items:center;padding:11px 0 11px 42px}
+.flow li::before{content:"";position:absolute;left:5px;width:16px;height:16px;border-radius:50%;background:var(--panel);border:2px solid var(--line);transition:.25s}
+.flow li small{color:var(--soft);text-align:right}
+.flow li.pass::before{background:var(--ok);border-color:var(--ok);box-shadow:0 0 0 6px rgba(79,224,176,.18)}
+.flow li.fail::before{background:var(--no);border-color:var(--no);box-shadow:0 0 0 6px rgba(255,115,132,.2)}
+.reply{margin-top:16px;padding:13px 16px;border-radius:10px;background:var(--bg);font:500 .9rem var(--mono);min-height:52px;border-left:4px solid var(--line);transition:border-color .3s}
+.reply.ok{border-color:var(--ok);color:var(--ok)}.reply.no{border-color:var(--no);color:var(--no)}
+
+.timeline{position:relative;padding-left:40px}
+.timeline .rail{position:absolute;left:6px;top:8px;bottom:8px;width:3px;background:var(--line)}
+.timeline .rail i{display:block;width:100%;height:100%;background:var(--key);transform-origin:top}
+.job{position:relative;padding-bottom:52px}
+.job:last-child{padding-bottom:0}
+.job::before{content:"";position:absolute;left:-41px;top:6px;width:17px;height:17px;border-radius:50%;background:var(--bg);border:3px solid var(--key)}
+.job .when{color:var(--key);font-weight:500}
+.job .where{color:var(--soft);margin-bottom:8px}
+
+.project{position:relative;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center;background:var(--panel);border:1px solid var(--line);border-radius:20px;padding:36px;margin-bottom:28px;overflow:hidden;transition:transform .25s,border-color .25s}
+.project>*{position:relative;min-width:0}
+.project::before{content:"";position:absolute;inset:0;background:radial-gradient(420px at var(--x,50%) var(--y,50%),rgba(127,171,255,.12),transparent 70%);opacity:0;transition:opacity .3s}
+.project:hover{border-color:var(--key)}.project:hover::before{opacity:1}
+.project h3{margin-bottom:12px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;list-style:none;margin:18px 0}
+.tags li{border:1px solid var(--line);border-radius:6px;padding:3px 11px;font-size:.88rem;color:var(--soft)}
+.link{color:var(--key);font-weight:600}
+.track{list-style:none;display:grid;gap:10px}
+.track li{padding:14px 18px;border-radius:10px;border:1px solid var(--line);background:var(--bg);transition:.45s}
+.track li.done{border-color:var(--ok);color:var(--ok)}
+.track li.now{background:var(--key);border-color:var(--key);color:var(--bg);font-weight:600;transform:translateX(14px)}
+.mods{list-style:none;display:grid;gap:10px}
+.mods li{padding:12px 18px;border-radius:10px;background:var(--bg);border:1px solid var(--line);animation:glow 8s infinite;animation-delay:calc(var(--i)*1.6s)}
+@keyframes glow{0%,18%{border-color:var(--ok);color:var(--ok);transform:translateX(14px)}24%,100%{border-color:var(--line);color:var(--ink);transform:none}}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(420px,100%),1fr));gap:28px}
+.project.small{display:flex;flex-direction:column;align-items:flex-start;gap:0;padding:28px;margin:0}
+.project.small h3{font-size:1.35rem}
+.project.small .link{margin-top:auto}
+.sub{margin:56px 0 18px}
+.ml{list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:14px}
+.ml a{display:flex;justify-content:space-between;align-items:center;gap:14px;height:100%;padding:18px 22px;border-radius:12px;background:var(--panel);border:1px solid var(--line);text-decoration:none;transition:transform .2s,border-color .2s}
+.ml a:hover{transform:translateY(-2px);border-color:var(--ok)}
+.ml small{color:var(--soft);text-align:right}
+.all{margin-top:28px}
+
+.stack{display:grid;gap:14px}
+.layer{display:grid;grid-template-columns:190px 1fr;gap:20px;align-items:center;padding:24px 28px;border-radius:14px;background:var(--panel);border-left:5px solid var(--key)}
+.layer ul{display:flex;flex-wrap:wrap;gap:10px;list-style:none}
+.layer li{padding:8px 16px;border-radius:8px;background:var(--bg);transition:transform .2s,background .2s,color .2s}
+.layer li:hover{transform:translateY(-2px);background:var(--line)}
+
+.contact h2{margin-bottom:16px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(220px,100%),1fr));border-block:1px solid var(--line)}
+.facts div{padding:22px 20px 22px 0}
+.facts dt{color:var(--soft);font-size:.9rem}
+.facts dd{font-weight:600}
+.services{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr));gap:36px}
+.services article{border-top:3px solid var(--key);padding-top:20px}
+.services h3{font-size:1.3rem;margin-bottom:10px}
+.services p{color:var(--soft)}
+.mail{font:600 clamp(1.2rem,3.5vw,2rem) var(--display);color:var(--key);margin-top:24px;overflow-wrap:anywhere}
+footer{padding:32px 0;border-top:1px solid var(--line);color:var(--soft);font-size:.92rem}
+
+@media(max-width:860px){
+  .hero,.project{grid-template-columns:1fr}
+  .project{padding:24px}
+  .layer{grid-template-columns:1fr;gap:12px}
+  section{padding:64px 0}.hero{padding:44px 0 64px}
+  nav ul{gap:16px;font-size:.95rem}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important}
+}
+</style>
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+
+<header>
+  <nav class="wrap" aria-label="Main">
+    <strong>Saybbulla</strong>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="bar" id="bar"></div>
+</header>
+
+<main>
+  <div class="wrap hero">
+    <div>
+      <p class="name">Saybbulla S B</p>
+      <h1>Full-Stack Software Developer</h1>
+      <p class="lede">I build web applications with Python, Django, Angular and NestJS, with a focus on role-based access and workflow automation.</p>
+      <div class="actions">
+        <a class="btn" href="#projects">View projects</a>
+        <a class="btn ghost" href="#contact">Contact me</a>
+      </div>
+    </div>
+    <div class="console">
+      <h2>How I secure an app</h2>
+      <p>Choose a user. Each one tries to approve a request.</p>
+      <div class="roles" role="group" aria-label="Role">
+        <button type="button" data-role="guest" aria-pressed="false">Guest</button>
+        <button type="button" data-role="employee" aria-pressed="false">Employee</button>
+        <button type="button" data-role="admin" aria-pressed="true">Admin</button>
+      </div>
+      <ol class="flow" id="flow">
+        <li class="pass"><span>Web page</span><small>sends request</small></li>
+        <li class="pass"><span>Django API</span><small>receives it</small></li>
+        <li class="pass"><span>Login check</span><small>who are you?</small></li>
+        <li class="pass"><span>Role check</span><small>are you allowed?</small></li>
+        <li class="pass"><span>MySQL</span><small>saves change</small></li>
+      </ol>
+      <div class="reply ok" id="reply" role="status">200 OK. Request approved.</div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <dl class="facts">
+      <div><dt>Current role</dt><dd>Software Developer, AiSemi</dd></div>
+      <div><dt>Location</dt><dd>Hyderabad, India</dd></div>
+      <div><dt>Core stack</dt><dd>Django, Angular, NestJS, MySQL</dd></div>
+      <div><dt>Education</dt><dd>BE, 2021 to 2025</dd></div>
+    </dl>
+  </div>
+
+  <section id="about">
+    <div class="wrap">
+      <h2>What I do</h2>
+      <div class="services">
+        <article class="reveal"><h3>Backend and APIs</h3><p>Server-side development and REST APIs with Python, Django, Node.js and NestJS, backed by MySQL.</p></article>
+        <article class="reveal"><h3>Web interfaces</h3><p>Screens built with Angular, HTML, CSS and JavaScript that connect to those APIs.</p></article>
+        <article class="reveal"><h3>Access and workflows</h3><p>Role-based access control, so people see and change only what they should, and automation of multi-step work.</p></article>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience">
+    <div class="wrap">
+      <h2>Experience and education</h2>
+      <div class="timeline" id="timeline">
+        <div class="rail"><i id="rail"></i></div>
+        <article class="job reveal">
+          <h3>Software Developer</h3>
+          <p class="where">AiSemi Private Limited, Hyderabad</p>
+          <p class="when">April 2026 to present</p>
+          <p>Python and Django development with MySQL, role-based access control and workflow automation.</p>
+        </article>
+        <article class="job reveal">
+          <h3>Trainee Software Engineer</h3>
+          <p class="where">Soft Suave Technologies, Chennai</p>
+          <p class="when">May 2025 to February 2026</p>
+          <p>Web development with Node.js, NestJS and Angular.</p>
+        </article>
+        <article class="job reveal">
+          <h3>Bachelor of Engineering</h3>
+          <p class="where">Scad College of Engineering and Technology, Tirunelveli</p>
+          <p class="when">2021 to 2025</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="wrap">
+      <h2>Projects</h2>
+      <article class="project reveal">
+        <div>
+          <h3>FoodFlow</h3>
+          <p>A food ordering web app with menu search, cart, checkout, order tracking and role-based access for kitchen staff. Built on an existing landing page template.</p>
+          <ul class="tags"><li>Python</li><li>Django</li><li>MySQL</li><li>JavaScript</li></ul>
+          <a class="link" href="https://github.com/saybbulla/Food-Ordering-and-Order-Tracking-App" target="_blank" rel="noopener">View code on GitHub</a>
+        </div>
+        <ol class="track" id="track" aria-label="Order stages">
+          <li class="now">Order placed</li><li>Preparing</li><li>Out for delivery</li><li>Delivered</li>
+        </ol>
+      </article>
+      <article class="project reveal">
+        <div>
+          <h3>Creative Agency Management System</h3>
+          <p>A full-stack app for a creative agency, with a manageable portfolio, team profiles, customer testimonials, client enquiry tracking and REST APIs.</p>
+          <ul class="tags"><li>Python</li><li>Django</li><li>MySQL</li><li>REST APIs</li></ul>
+          <a class="link" href="https://github.com/saybbulla/Creative-Design-Full-Stack-Portfolio-and-Client-Management-System" target="_blank" rel="noopener">View code on GitHub</a>
+        </div>
+        <ul class="mods" aria-label="Modules"><li style="--i:0">Portfolio</li><li style="--i:1">Team profiles</li><li style="--i:2">Testimonials</li><li style="--i:3">Client enquiries</li><li style="--i:4">REST APIs</li></ul>
+      </article>
+      <div class="cards">
+        <article class="project small reveal">
+          <h3>Mobile Shop</h3>
+          <p>A mobile shop application built with TypeScript and Angular.</p>
+          <ul class="tags"><li>TypeScript</li><li>Angular</li></ul>
+          <a class="link" href="https://github.com/saybbulla/mobile-shop-backend" target="_blank" rel="noopener">View code on GitHub</a>
+        </article>
+        <article class="project small reveal">
+          <h3>Client Relationship Management System</h3>
+          <p>Manages client relationships for a business agency.</p>
+          <ul class="tags"><li>Python</li></ul>
+          <a class="link" href="https://github.com/saybbulla/Business-Agency-and-Client-Relationship-Management-System" target="_blank" rel="noopener">View code on GitHub</a>
+        </article><article class="project small reveal">
+          <h3>Architecture and Interior Design Management System</h3>
+          <p>A management system for architecture and interior design work.</p>
+          <ul class="tags"><li>Web</li><li>CSS</li></ul>
+          <a class="link" href="https://github.com/saybbulla/Architecture-and-Interior-Design-Management-System" target="_blank" rel="noopener">View code on GitHub</a>
+        </article><article class="project small reveal">
+          <h3>AI Interview Simulator</h3>
+          <p>A project for practising job interviews in a simulated setting.</p>
+          <ul class="tags"><li>Python</li><li>AI</li></ul>
+          <a class="link" href="https://github.com/saybbulla/AI-Interview-Simulator" target="_blank" rel="noopener">View code on GitHub</a>
+        </article>
+      </div>
+      <h3 class="sub">Machine learning notebooks</h3>
+      <ul class="ml"><li class="reveal"><a href="https://github.com/saybbulla/Gold-Price-Prediction-using-ML" target="_blank" rel="noopener"><span>Gold price prediction</span><small>Jupyter Notebook</small></a></li><li class="reveal"><a href="https://github.com/saybbulla/Stock-Price-Prediction" target="_blank" rel="noopener"><span>Stock price prediction</span><small>Jupyter Notebook</small></a></li><li class="reveal"><a href="https://github.com/saybbulla/Medical-Insurance-Cost-Estimation" target="_blank" rel="noopener"><span>Medical insurance cost estimation</span><small>Jupyter Notebook</small></a></li><li class="reveal"><a href="https://github.com/saybbulla/Email-Detection-Spam-or-Not-" target="_blank" rel="noopener"><span>Spam email detection</span><small>Jupyter Notebook</small></a></li></ul>
+      <p class="all"><a class="link" href="https://github.com/saybbulla?tab=repositories" target="_blank" rel="noopener">See all repositories on GitHub</a></p>
+    </div>
+  </section>
+
+  <section id="skills">
+    <div class="wrap">
+      <h2>Technical skills</h2>
+      <div class="stack">
+        <div class="layer reveal"><h3>Interface</h3><ul><li>Angular</li><li>HTML</li><li>CSS</li><li>JavaScript</li></ul></div>
+        <div class="layer reveal"><h3>Server</h3><ul><li>Python</li><li>Django</li><li>Node.js</li><li>NestJS</li><li>REST APIs</li></ul></div>
+        <div class="layer reveal"><h3>Data</h3><ul><li>MySQL</li></ul></div>
+        <div class="layer reveal"><h3>Business logic</h3><ul><li>Role-based access control</li><li>Workflow automation</li></ul></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <div class="wrap">
+      <h2>Get in touch</h2>
+      <p>Send me an email or connect with me on LinkedIn.</p>
+      <p class="mail">saybbulla@gmail.com</p>
+      <div class="actions">
+        <a class="btn" href="mailto:saybbulla@gmail.com">Email me</a>
+        <button class="btn ghost" type="button" id="copy">Copy email</button>
+        <a class="btn ghost" href="https://linkedin.com/in/s-b-saybbulla" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn ghost" href="https://github.com/saybbulla" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer><div class="wrap">Saybbulla S B, Full-Stack Software Developer</div></footer>
+
+<script>
+const $ = (s) => document.querySelector(s);
+const $$ = (s) => [...document.querySelectorAll(s)];
+const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+// Role-based access demo
+const outcomes = {
+  guest:    { stop: 2, text: '401 Unauthorized. Please log in first.' },
+  employee: { stop: 3, text: '403 Forbidden. Only an admin can approve.' },
+  admin:    { stop: -1, text: '200 OK. Request approved.' }
+};
+let timers = [];
+function run(role) {
+  timers.forEach(clearTimeout); timers = [];
+  const steps = $$('#flow li'), reply = $('#reply'), { stop, text } = outcomes[role];
+  $$('.roles button').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.role === role)));
+  steps.forEach((s) => s.className = '');
+  reply.className = 'reply'; reply.textContent = 'Checking...';
+  const last = stop < 0 ? steps.length - 1 : stop;
+  for (let i = 0; i <= last; i++) {
+    timers.push(setTimeout(() => {
+      steps[i].className = i === stop ? 'fail' : 'pass';
+      if (i === last) { reply.className = 'reply ' + (stop < 0 ? 'ok' : 'no'); reply.textContent = text; }
+    }, still ? 0 : 320 * (i + 1)));
+  }
+}
+let touched = false;
+$$('.roles button').forEach((b) => b.addEventListener('click', () => { touched = true; run(b.dataset.role); }));
+if (!still) {
+  const order = ['guest', 'employee', 'admin'];
+  let r = 0;
+  const demo = setInterval(() => {
+    if (touched || r >= order.length) return clearInterval(demo);
+    run(order[r++]);
+  }, 3400);
+}
+
+// FoodFlow order tracker
+if (!still) {
+  const stages = $$('#track li');
+  let at = 0;
+  setInterval(() => {
+    at = (at + 1) % stages.length;
+    stages.forEach((s, i) => s.className = i < at ? 'done' : i === at ? 'now' : '');
+  }, 1600);
+}
+
+// Sections slide in as they appear
+if (!still && 'IntersectionObserver' in window) {
+  const watch = new IntersectionObserver((entries) => entries.forEach((e) => {
+    if (!e.isIntersecting) return;
+    e.target.animate([{ opacity: .15, transform: 'translateY(24px)' }, { opacity: 1, transform: 'none' }], { duration: 750, easing: 'cubic-bezier(.2,.8,.2,1)' });
+    watch.unobserve(e.target);
+  }), { threshold: .15 });
+  $$('.reveal').forEach((el) => watch.observe(el));
+}
+
+// Scroll progress, timeline fill, active menu link
+function onScroll() {
+  const max = document.documentElement.scrollHeight - innerHeight;
+  $('#bar').style.transform = `scaleX(${max > 0 ? scrollY / max : 0})`;
+  const box = $('#timeline').getBoundingClientRect();
+  const fill = Math.min(1, Math.max(0, (innerHeight * .7 - box.top) / box.height));
+  $('#rail').style.transform = `scaleY(${still ? 1 : fill})`;
+  let current = '';
+  $$('section[id]').forEach((s) => { if (s.getBoundingClientRect().top < innerHeight * .4) current = s.id; });
+  if (max > 0 && scrollY >= max - 2) current = 'contact';
+  $$('nav a').forEach((a) => a.classList.toggle('on', a.hash === '#' + current));
+}
+addEventListener('scroll', onScroll, { passive: true });
+addEventListener('resize', onScroll);
+onScroll();
+
+// Soft highlight that follows the pointer on project cards
+$$('.project').forEach((card) => card.addEventListener('pointermove', (e) => {
+  const r = card.getBoundingClientRect();
+  card.style.setProperty('--x', e.clientX - r.left + 'px');
+  card.style.setProperty('--y', e.clientY - r.top + 'px');
+}));
+
+// Copy email
+$('#copy').addEventListener('click', async (e) => {
+  const button = e.currentTarget;
+  try { await navigator.clipboard.writeText('saybbulla@gmail.com'); button.textContent = 'Email copied'; }
+  catch { button.textContent = 'Select the email above to copy'; }
+  setTimeout(() => button.textContent = 'Copy email', 2500);
+});
+
+// Background: data points linked like a network
+const canvas = $('#net'), ctx = canvas.getContext('2d');
+let w, h, dots = [];
+const mouse = { x: -999, y: -999 };
+function size() {
+  const d = Math.min(devicePixelRatio || 1, 2);
+  w = innerWidth; h = innerHeight;
+  canvas.width = w * d; canvas.height = h * d; ctx.setTransform(d, 0, 0, d, 0, 0);
+  dots = Array.from({ length: Math.min(80, Math.round(w * h / 17000)) }, () => ({
+    x: Math.random() * w, y: Math.random() * h, vx: (Math.random() - .5) * .35, vy: (Math.random() - .5) * .35 }));
+}
+function link(a, b, reach, color) {
+  const dist = Math.hypot(a.x - b.x, a.y - b.y);
+  if (dist > reach) return;
+  ctx.strokeStyle = `rgba(${color},${(1 - dist / reach) * .35})`;
+  ctx.beginPath(); ctx.moveTo(a.x, a.y); ctx.lineTo(b.x, b.y); ctx.stroke();
+}
+function draw() {
+  ctx.clearRect(0, 0, w, h);
+  dots.forEach((p, i) => {
+    if (!still) { p.x = (p.x + p.vx + w) % w; p.y = (p.y + p.vy + h) % h; }
+    ctx.fillStyle = 'rgba(179,186,234,.5)';
+    ctx.fillRect(p.x - 1.5, p.y - 1.5, 3, 3);
+    for (let j = i + 1; j < dots.length; j++) link(p, dots[j], 120, '140,155,235');
+    link(p, mouse, 180, '127,171,255');
+  });
+  if (!still) requestAnimationFrame(draw);
+}
+addEventListener('resize', () => { size(); if (still) draw(); });
+addEventListener('pointermove', (e) => { mouse.x = e.clientX; mouse.y = e.clientY; });
+size(); draw();
+</script>
+</body>
+</html>
